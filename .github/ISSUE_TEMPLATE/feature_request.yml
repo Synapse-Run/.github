@@ -1,0 +1,51 @@
+name: Feature request
+description: Suggest a feature or enhancement
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing, please check existing issues + Discussions for similar requests.
+
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Which Synapse-Run project? (e.g. `cell`, `boreal`)
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What user-facing problem does this feature solve? Who is affected?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How should the feature work? API shape, expected behavior, examples.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: What other approaches did you consider? Why is this one better?
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope / impact
+      options:
+        - "Small (1-2 days, no breaking changes)"
+        - "Medium (1-2 weeks, possibly new public API)"
+        - "Large (multi-week, architectural change or breaking)"
+        - "I don't know"
+    validations:
+      required: true

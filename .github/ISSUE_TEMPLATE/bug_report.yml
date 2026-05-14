@@ -1,0 +1,79 @@
+name: Bug report
+description: Report a bug in a Synapse-Run project
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+
+        Please file security vulnerabilities **privately** via the repo's Security tab → "Report a vulnerability", not as a public issue.
+
+  - type: input
+    id: project
+    attributes:
+      label: Project
+      description: Which Synapse-Run project? (e.g. `cell`, `boreal`)
+      placeholder: cell
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: SDK / package version (`pip show synapserun`, `npm ls @runsynapse/sdk`)
+      placeholder: "0.5.2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options:
+        - "Local (api_url=\"local\", PyO3 in-process)"
+        - "Self-hosted gateway"
+        - "Managed (cell.synapserun.dev)"
+        - "Other / not applicable"
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system + version
+      placeholder: "macOS 15.3 / Ubuntu 24.04 / Windows 11"
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug. Include error messages and stack traces.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal repro
+      description: A minimal code snippet that triggers the bug. Indent with 4 spaces or use fenced code blocks.
+      render: python
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Anything else?
+      description: Logs, screenshots, related issues, links to upstream discussions.

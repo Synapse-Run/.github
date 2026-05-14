@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question / discussion
+    url: https://github.com/Synapse-Run/cell/discussions
+    about: For open-ended questions, "how do I...", or design discussions, please use Discussions on the relevant repo.
+  - name: Security vulnerability
+    url: https://github.com/Synapse-Run/cell/security/advisories/new
+    about: Do NOT file public issues for security bugs. Use private vulnerability reporting on the affected repo.
+  - name: Commercial / sales / trademark
+    url: https://synapserun.dev
+    about: For commercial licensing, enterprise pilots, sales, or trademark questions, email the addresses listed on synapserun.dev.
